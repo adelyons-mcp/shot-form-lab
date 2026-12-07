@@ -1,0 +1,13 @@
+{
+  "name": "shot-form-lab",
+  "version": "1.0.0",
+  "description": "Ask about your basketball shot form: which fundamentals improved or slipped, trends, sessions. Your own Shot Form Lab data, read-only; connect with a one-time code from the Shot Form Lab app. By Adelyons.",
+  "mcpServers": {
+    "shotformlab": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/shotformlab/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
